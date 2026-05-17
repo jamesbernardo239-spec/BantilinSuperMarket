@@ -1,78 +1,131 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <title>Bantilin Super Mart</title>
-    <style>
-      body {
-        background-color: #e6f3ff;
-        font-family: Arial;
-      }
-      h1 {
-        color: #003366;
-        text-align: center;
-      }
-      h2 {
-        color: #006600;
-        border-bottom: 2px solid #006600;
-      }
-      .menu {
-        background-color: white;
-        padding: 10px;
-        border-radius: 10px;
-      }
-    </style>
-  </head>
-  <body>
-    <h1>BANTILIN SUPER MART</h1>
-    <p style="text-align:center;"><b>Owned by: James B. Bantilin - The January 23 Boy</b></p>
-    <p style="text-align:center;">Murang bilihin. Mabilis na serbisyo. Sa Tugbungan lang yan.</p>
-    
-    <div class="menu">
-      <h2>🍚 BIGAS & DELATA</h2>
-      <p>✅ Bigas Dinorado - ₱50/kilo</p>
-      <p>✅ Bigas Sinandomeng - ₱48/kilo</p>
-      <p>✅ Mega Sardines Green - ₱28</p>
-      <p>✅ 555 Tuna Afritada - ₱35</p>
-      <p>✅ Argentina Corned Beef - ₱42</p>
-      
-      <h2>🍜 NOODLES & KAPE</h2>
-      <p>✅ Lucky Me Pancit Canton - ₱15</p>
-      <p>✅ Lucky Me Beef - ₱12</p>
-      <p>✅ Nissin Cup Noodles - ₱25</p>
-      <p>✅ Kopiko Brown Twin Pack - ₱15</p>
-      <p>✅ Nescafe 3-in-1 Original - ₱8</p>
-      <p>✅ Milo Sachet - ₱10</p>
-      
-      <h2>🥤 INUMIN</h2>
-      <p>✅ Coke 1.5L - ₱70</p>
-      <p>✅ Sprite 1.5L - ₱70</p>
-      <p>✅ Royal 1.5L - ₱70</p>
-      <p>✅ Nature's Spring 500ml - ₱15</p>
-      <p>✅ Zesto Big 250 - ₱12</p>
-      
-      <h2>🧼 SABON & SHAMPOO</h2>
-      <p>✅ Safeguard Jumbo White - ₱25</p>
-      <p>✅ Dove Bar Pink - ₱35</p>
-      <p>✅ Head & Shoulders Sachet - ₱7</p>
-      <p>✅ Palmolive Shampoo - ₱7</p>
-      <p>✅ Tide Powder Twin Pack - ₱15</p>
-      
-      <h2>🍬 CHICHIRYA & CANDY</h2>
-      <p>✅ Piattos Cheese Big - ₱35</p>
-      <p>✅ Nova Country Cheddar - ₱35</p>
-      <p>✅ Chippy Garlic - ₱8</p>
-      <p>✅ Cloud 9 Classic - ₱10</p>
-      <p>✅ Choco Mucho - ₱10</p>
+<head>
+  <title>Bantilin Super Market</title>
+  <style>
+    body {
+      background-color: #c6f3ff;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      background-color: #004d00;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    h2 {
+      color: #004d00;
+      border-bottom: 2px solid #004d00;
+      padding-bottom: 5px;
+      margin-top: 30px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      background: white;
+      margin: 10px 0;
+      padding: 12px;
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .item-info {
+      flex: 1;
+    }
+    .buttons {
+      display: flex;
+      gap: 8px;
+    }
+    button {
+      padding: 8px 12px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .add-btn {
+      background-color: #28a745;
+      color: white;
+    }
+    .order-btn {
+      background-color: #007bff;
+      color: white;
+    }
+    button:hover {
+      opacity: 0.8;
+    }
+    .contact {
+      margin-top: 40px;
+      background: #e6ffe6;
+      padding: 15px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Bantilin Super Market</h1>
+
+<h2>Rice</h2>
+<ul>
+  <li>
+    <div class="item-info">Rice 5kg - ₱300</div>
+    <div class="buttons">
+      <button class="add-btn" onclick="alert('Added Rice 5kg to cart!')">Add to Cart</button>
+      <button class="order-btn" onclick="alert('Order placed for Rice 5kg!')">Order</button>
     </div>
-    
-    <h2>📞 ORDER NA MGA SUKI!</h2>
-    <p><b>Tawag o Text: 0994-292-6330</b></p>
-    <p><b>Free delivery:</b> Tugbungan Area - Minimum ₱200</p>
-    <p><b>Store Hours:</b> 6:00 AM - 9:00 PM, Lunes hanggang Linggo</p>
-    
-    <p style="text-align:center; margin-top:20px;">
-      <i>“Anim na kalidad, anim na serbisyo, anim na dahilan para bumalik”</i><br>
-      <b>- Number 6 ♒6️⃣ - Bantilin IT Solutions</b>
-    </p>
-  </body>
+  </li>
+  <li>
+    <div class="item-info">Rice 10kg - ₱580</div>
+    <div class="buttons">
+      <button class="add-btn" onclick="alert('Added Rice 10kg to cart!')">Add to Cart</button>
+      <button class="order-btn" onclick="alert('Order placed for Rice 10kg!')">Order</button>
+    </div>
+  </li>
+</ul>
+
+<h2>Canned Goods</h2>
+<ul>
+  <li>
+    <div class="item-info">Sardines - ₱25</div>
+    <div class="buttons">
+      <button class="add-btn" onclick="alert('Added Sardines to cart!')">Add to Cart</button>
+      <button class="order-btn" onclick="alert('Order placed for Sardines!')">Order</button>
+    </div>
+  </li>
+  <li>
+    <div class="item-info">Corned Beef - ₱45</div>
+    <div class="buttons">
+      <button class="add-btn" onclick="alert('Added Corned Beef to cart!')">Add to Cart</button>
+      <button class="order-btn" onclick="alert('Order placed for Corned Beef!')">Order</button>
+    </div>
+  </li>
+</ul>
+
+<h2>Noodles</h2>
+<ul>
+  <li>
+    <div class="item-info">Instant Noodles - ₱15</div>
+    <div class="buttons">
+      <button class="add-btn" onclick="alert('Added Instant Noodles to cart!')">Add to Cart</button>
+      <button class="order-btn" onclick="alert('Order placed for Instant Noodles!')">Order</button>
+    </div>
+  </li>
+</ul>
+
+<div class="contact">
+  <h3>Contact & Info</h3>
+  <p><b>Phone:</b> 09942926330 </p>
+  <p><b>Delivery:</b> Available within Bantilin</p>
+  <p><b>Hours:</b> 6AM - 8PM Daily</p>
+</div>
+
+</body>
 </html>
